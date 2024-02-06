@@ -5,3 +5,5 @@
 * [3. Bouwen 🏝]()
 * [4. Integreren 🏖]()
 * [5. Testen 🏝]()
+* [6. Standups 🏖]()
+* [7. Sprintreview 🏝]()
