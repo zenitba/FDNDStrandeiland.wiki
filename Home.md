@@ -6,3 +6,4 @@
 * [4. Integreren 🏖]()
 * [5. Testen 🏝]()
 * [6. Kampvuursessie 🏝]()
+* [7. Standups 🏝]()
