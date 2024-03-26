@@ -5,4 +5,4 @@
 * [3. Bouwen 🏝]()
 * [4. Integreren 🏖]()
 * [5. Testen 🏝]()
-* [6. Sprintreview 🏝]()
+* [6. Kampvuursessie 🏝]()
